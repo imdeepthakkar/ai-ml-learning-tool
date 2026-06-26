@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.repo_cache.json
+.tutor_progress.json
